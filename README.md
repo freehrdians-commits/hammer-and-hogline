@@ -1,4 +1,4 @@
-# Hammer & Hogline
+# PERFECT SWEEP: Golden Zone Curling
 
 [![make.fun competition](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
 [![rank](https://make.fun/badge/best-curling-game-20261228-2125/freehrdians-commits/hammer-and-hogline/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)

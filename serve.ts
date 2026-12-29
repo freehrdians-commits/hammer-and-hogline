@@ -17,4 +17,4 @@ createServer((req, res) => {
   }
   res.writeHead(200, { 'content-type': types[extname(file)] ?? 'application/octet-stream' });
   res.end(readFileSync(file));
-}).listen(8080, () => console.log('Hammer & Hogline at http://localhost:8080'));
+}).listen(8080, () => console.log('PERFECT SWEEP: Golden Zone Curling at http://localhost:8080'));

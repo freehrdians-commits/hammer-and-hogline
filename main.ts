@@ -1,4 +1,4 @@
-// Hammer & Hogline — make.fun entry program (Node standard library only).
+// PERFECT SWEEP: Golden Zone Curling — make.fun entry program (Node standard library only).
 //
 // The game itself is the static site under game/ (game/index.html, one
 // self-contained page: canvas curling with aim/power/spin, sweep timing,
@@ -40,7 +40,7 @@ const caps: DossierCaps = {
 // missing cover shot instead of the grader doing it.
 for (const required of ['game/index.html', 'screenshots/1-cover.jpg']) {
   if (!existsSync(join(here, required))) {
-    console.error('Hammer & Hogline: missing required file', required);
+    console.error('PERFECT SWEEP: Golden Zone Curling: missing required file', required);
     process.exit(1);
   }
 }
@@ -51,10 +51,10 @@ try {
   const shotInfo = shots
     .map((name) => `${name} (${Math.round(statSync(join(out, 'screenshots', name)).size / 1024)} KiB)`)
     .join(', ');
-  console.log('Hammer & Hogline: game/, screenshots/ and dossier.json written to', out);
+  console.log('PERFECT SWEEP: Golden Zone Curling: game/, screenshots/ and dossier.json written to', out);
   console.log('Screenshots handed in:', shotInfo);
 } catch (err) {
   if (!(err instanceof DossierError)) throw err;
-  console.error('Hammer & Hogline: dossier refused:', err.message);
+  console.error('PERFECT SWEEP: Golden Zone Curling: dossier refused:', err.message);
   process.exitCode = 1;
 }

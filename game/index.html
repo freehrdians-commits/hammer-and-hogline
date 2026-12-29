@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hammer &amp; Hogline — Curling</title>
+<title>PERFECT SWEEP: Golden Zone Curling</title>
 <style>
   html,body{margin:0;padding:0;background:#0b1626;height:100%;overflow:hidden;
     font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif}
@@ -18,7 +18,7 @@
 <script>
 'use strict';
 /* ============================================================
-   HAMMER & HOGLINE — a complete curling match in one static page.
+   PERFECT SWEEP: Golden Zone Curling — a complete match in one page.
    Aim + power, spin/curl with a curved preview, rhythmic SWEEP
    timing, stone-on-stone physics (draws, guards, takeouts),
    8 ends x 8 stones, hammer rules, extra end on a tie,
@@ -414,7 +414,7 @@ const sheetCv=document.createElement('canvas');sheetCv.width=W;sheetCv.height=H;
   c.fillStyle='#1d5c99';rr(c,SHEET.x-16,SHEET.y-16,SHEET.w+32,20,8);c.fill();
   rr(c,SHEET.x-16,SHEET.y+SHEET.h-4,SHEET.w+32,20,8);c.fill();
   c.font='bold 13px system-ui';c.textAlign='center';
-  const ads=['HAMMER & HOGLINE','SWEEP!','GRANITE CO.','HOUSE PARTY','CURL POWER','PINE ARENA'];
+  const ads=['PERFECT SWEEP','GOLDEN ZONE','GRANITE CO.','HOUSE PARTY','CURL POWER','PINE ARENA'];
   ads.forEach((t,i)=>{c.fillStyle=i%2?'#ffd94d':'#ffffff';
     c.fillText(t,180+i*185,SHEET.y-2);c.fillText(ads[(i+3)%6],180+i*185,SHEET.y+SHEET.h+13)});
   // ice with texture, sheen and skate marks
@@ -436,7 +436,7 @@ const sheetCv=document.createElement('canvas');sheetCv.width=W;sheetCv.height=H;
   c.strokeStyle='rgba(31,95,214,0.10)';c.lineWidth=26;
   c.beginPath();c.arc(430,CY,92,0,7);c.stroke();
   c.fillStyle='rgba(31,95,214,0.13)';c.font='bold 30px system-ui';c.textAlign='center';
-  c.fillText('HAMMER & HOGLINE',430,CY+10);
+  c.fillText('PERFECT SWEEP',430,CY+10);
   // house rings
   const ring=(r,col)=>{c.fillStyle=col;c.beginPath();c.arc(TEE.x,TEE.y,r,0,7);c.fill()};
   ring(HOUSE.r,'#1f5fd6');ring(HOUSE.r*0.66,'#f7fbff');ring(HOUSE.r*0.40,'#d92b2b');
@@ -589,8 +589,8 @@ function drawHUD(){
   // top bar
   ctx.fillStyle='rgba(8,24,44,0.92)';ctx.fillRect(0,0,W,96);
   ctx.fillStyle='#ffd94d';ctx.fillRect(0,96,W,3);
-  text('HAMMER & HOGLINE',26,40,27,'#ffffff','left');
-  text(G.fast?'SWEEP TIMING · FAST x3 ON (F)':'SWEEP TIMING CURLING · F = FAST x3',
+  text('PERFECT SWEEP',26,40,27,'#ffffff','left');
+  text(G.fast?'GOLDEN ZONE CURLING · FAST x3 ON (F)':'GOLDEN ZONE CURLING · F = FAST x3',
     27,66,13,G.fast?'#ffd94d':'#9fd0ff','left');
   // end + hammer
   panel(330,14,196,68);
@@ -673,11 +673,12 @@ function drawBottomBar(){
 /* ---------- overlays ---------- */
 function drawMenu(){
   panel(300,150,680,440);
-  text('HAMMER & HOGLINE',640,222,52,'#ffffff');
-  text('Eight ends. Sixteen stones. One golden sweep beat.',640,258,19,'#9fd0ff');
-  text('Aim with the mouse, bend it with spin, then sweep on rhythm',640,300,17,'#e6f3ff');
-  text('to stretch the stone home — or smash their counter out.',640,326,17,'#e6f3ff');
-  text('Last stone of the end is the hammer. Use it well.',640,360,17,'#ffd94d');
+  text('PERFECT SWEEP',640,212,52,'#ffffff');
+  text('GOLDEN ZONE CURLING',640,250,29,'#ffd94d');
+  text('Eight ends. Sixteen stones. One golden sweep beat.',640,284,19,'#9fd0ff');
+  text('Aim with the mouse, bend it with spin, then sweep on rhythm',640,320,17,'#e6f3ff');
+  text('to stretch the stone home — or smash their counter out.',640,346,17,'#e6f3ff');
+  text('Last stone of the end is the hammer. Use it well.',640,378,17,'#ffd94d');
   for(const b of menuButtons()){
     const hot=mouse.x>b.x&&mouse.x<b.x+b.w&&mouse.y>b.y&&mouse.y<b.y+b.h;
     ctx.fillStyle=hot?'#ffd94d':'#1d5c99';rr(ctx,b.x,b.y,b.w,b.h,12);ctx.fill();

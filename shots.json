@@ -1,1 +1,26 @@
-{"bot_test":"?auto=1&fast=1&seed=N plays a full AI-vs-AI match; document.title reports DONE <winner> <score> ends=<n> throws=<n>. ?qa=1 runs deterministic edge-case checks; title reports QA <passed>/<total> and #qa-result holds JSON numbers","screenshots":[{"file":"screenshots/1-cover.jpg","note":"Tight crop on the house: End 6, hammer RED, stone sweeping home on a thick gold-and-cyan brush trail, needle in the gold zone, PERFECT SWEEP pill, SPACE prompt over the meter, dotted spin path to the house","scene":"?scene=cover&seed=7"},{"file":"screenshots/2-aim-spin.jpg","note":"Aim with spin 0.85, navy/cyan dotted preview with white halo bending around the guard","scene":"?scene=aim&seed=7"},{"file":"screenshots/3-sweep-timing.jpg","note":"PERFECT SWEEP moment full sheet: needle in the gold zone, glowing brush trail, SWEEP pill, SPACE keycap over the meter","scene":"?scene=sweep&seed=7"},{"file":"screenshots/4-end-summary.jpg","note":"End 6 summary, counting stone ringed, hammer passes","scene":"?scene=summary&seed=7"}],"viewport":"1280x720"}
+{
+ "bot_test": "?auto=1&fast=1&seed=N plays a full AI-vs-AI match; document.title reports DONE <winner> <score> ends=<n> throws=<n>. ?qa=1 runs deterministic edge-case checks; title reports QA <passed>/<total> and #qa-result holds JSON numbers",
+ "screenshots": [
+  {
+   "file": "screenshots/1-cover.jpg",
+   "note": "PERFECT SWEEP: Golden Zone Curling \u2014 Tight crop on the house: End 6, hammer RED, stone sweeping home on a thick gold-and-cyan brush trail, needle in the gold zone, PERFECT SWEEP pill, SPACE prompt over the meter, dotted spin path to the house",
+   "scene": "?scene=cover&seed=7"
+  },
+  {
+   "file": "screenshots/2-aim-spin.jpg",
+   "note": "Aim with spin 0.85, navy/cyan dotted preview with white halo bending around the guard",
+   "scene": "?scene=aim&seed=7"
+  },
+  {
+   "file": "screenshots/3-sweep-timing.jpg",
+   "note": "PERFECT SWEEP moment full sheet: needle in the gold zone, glowing brush trail, SWEEP pill, SPACE keycap over the meter",
+   "scene": "?scene=sweep&seed=7"
+  },
+  {
+   "file": "screenshots/4-end-summary.jpg",
+   "note": "End 6 summary, counting stone ringed, hammer passes",
+   "scene": "?scene=summary&seed=7"
+  }
+ ],
+ "viewport": "1280x720"
+}
